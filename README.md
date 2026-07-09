@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Financial Entry Automation">
+  <img src="assets/images/banner.png" alt="Financial Entry Automation">
 </p>
 
 <h1 align="center">Financial Entry Automation</h1>
