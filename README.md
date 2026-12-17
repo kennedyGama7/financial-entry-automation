@@ -218,7 +218,7 @@ Ao longo do desenvolvimento, refatorei diversas partes da aplicação para deix�
 
 Desenvolvedor Python em formação, com foco em automação de processos, análise de dados e desenvolvimento de software.
 
-- LinkedIn: *(https://www.linkedin.com/in/joao-kennedy-gama)*
+- LinkedIn: *(https://www.linkedin.com/in/kennedygama/)*
 - GitHub: *(https://github.com/kennedyGama7/)*
 
 ---
